@@ -1,9 +1,9 @@
 # Month 1: Background Research and Planning
 
 ## Literature Review:
-        Study Kalman filters, focusing on their mathematical foundation and applications.
-        Review FPGA basics, VHDL programming, and digital signal processing (DSP) techniques.
-        Explore existing implementations of Kalman filters on FPGAs.
+Study Kalman filters, focusing on their mathematical foundation and applications.
+Review FPGA basics, VHDL programming, and digital signal processing (DSP) techniques.
+Explore existing implementations of Kalman filters on FPGAs.
 
 ## Application-Specific Research:
         For IMU sensor fusion: Understand the types of sensors (accelerometers, gyroscopes, magnetometers) and their data fusion techniques.
