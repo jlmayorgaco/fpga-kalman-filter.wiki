@@ -15,7 +15,7 @@
           <h2 class="heading-element">Lit. Review</h2>
         </div>
         <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH2--Literature-Review-&-State%E2%80%90of%E2%80%90the%E2%80%90art" >
-          <img src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__state-of-the-art.png?raw=true"/>
+          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__state-of-the-art.png?raw=true"/>
         </a>
       </td>
       <td>
@@ -23,7 +23,7 @@
           <h2 class="heading-element">Circuits</h2>
         </div>
         <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH4--Circuits-&-Schematics" >
-          <img src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__circuits.svg?raw=true"/>
+          <img width="200px"  src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__circuits.svg?raw=true"/>
         </a>
       </td>
     </tr>
