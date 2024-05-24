@@ -65,6 +65,21 @@ The current body of knowledge highlights the effectiveness of Kalman filters in 
 
 The aim of the systematic review is to compare, synthesize, and assess various studies on FPGA-based Kalman filters to determine their effectiveness in improving performance and accuracy in IMU sensor fusion and power electronics prediction. This review will help reveal the range and reliability of results, identify best practices, and provide a foundation for future research in this area.
 
+
+
+
+## Screening Criteria
+Based on [1] this are important field to check
+1. Journals – you might limit your search just to certain trusted ones;
+2. Date of publication;
+3. Named authors – you might limit it to certain authors whose work is well-known in this area;
+4. Location – where the research was undertaken a hospital, health department, factories, banks, and so on;
+5. Funding – consider whether it was funded by a commercial concern, which might affect its impartiality;
+6. Research question – you might only consider those that address a research question relevant to yours;
+7. Type of methodology;
+8. Population and sampling methodology – consider what size of sample was chosen and how the subjects were selected;
+9. Intervention – you will have to consider what sort of intervention was involved and how the data was analysed.
+
 ## References
 
 [1] B. Greetham, *How to write your literature review*, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
