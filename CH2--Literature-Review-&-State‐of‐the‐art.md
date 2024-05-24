@@ -1,3 +1,91 @@
+
+# Literature Review Steps : 
+Based on [1], the following steps are the outline for every literature review :
+
+* 1 Formulate the RQ (research question) that you want to research.
+`
+- What are the advantages and disadvantages of FPGA-based implementations of Kalman filters vs software implementations ?
+- What are the trends in FPGA-based implementations of Kalman Filters in academics?
+- How can FPGA-based implementations of Kalman filters, using VHDL, improve the performance and accuracy of IMU sensor fusion for quadcopters and prediction in power electronics?
+`
+* 2 Describe the context of your research (how others studies relate to each other and address issues that have a bearing on your own research project).
+`The research on FPGA-based Kalman filters is situated at the intersection of **signal processing**, **control theory**, and **hardware design**. Previous studies have demonstrated the potential of Kalman filters in various applications (???), from aerospace to finance, due to their ability to provide optimal state estimates in noisy environments. FPGAs, known for their parallel processing capabilities and reconfigurability, present a promising platform for implementing these filters. However, existing studies often focus on either **software-based implementations** (?? How many? Why? What are they lossing?) or specific applications without thoroughly exploring the integration of Kalman filters on FPGAs for real-time, high-performance (??? how much is high performance, how much is better?) applications such as quadcopter navigation and power electronics.`
+* 3 Write your critical **findings of these studies.**
+`
+    **Performance Improvements:** FPGA-based implementations of Kalman filters can achieve significant performance improvements over software-based solutions, particularly in terms of speed and latency.
+    **Resource Utilization:** Efficient VHDL coding and FPGA resource management are crucial for optimizing the performance of Kalman filters.
+    **Application-Specific Optimizations:** Tailoring the Kalman filter design to specific applications, such as IMU sensor fusion and power electronics, can enhance accuracy and reliability.
+    **Challenges:** Common challenges include managing power consumption, handling non-linearities (addressed by Extended Kalman Filters), and ensuring scalability.
+`
+* 4 Outline the relevant **theories**, **methodologies** and **research tools** and **instruments** that you want to use in your research.
+`
+**Theories:**
+
+    Kalman Filtering: A recursive solution to the discrete-data linear filtering problem.
+    Extended Kalman Filtering (EKF): An extension for non-linear systems.
+    Distributed Kalman Filtering (DKF): Adaptation for distributed sensor networks.
+
+**Methodologies:**
+
+    VHDL Programming: For describing the hardware implementation of Kalman filters.
+    FPGA Design and Simulation: Using tools like GHDL for simulation and synthesis.
+    Digital Signal Processing (DSP): Techniques for handling and processing sensor data.
+
+**Research Tools:**
+
+    Bibliometrix: For bibliometric analysis of literature.
+    Atlas.ti: For qualitative data analysis.
+    FPGA Development Tools: Such as Xilinx Vivado, Altera Quartus for FPGA design and testing.
+`
+* 5 Identify new solutions to previous research problems or resolve conflicts between previous studies.
+`
+    **Optimization Techniques:** Developing new VHDL optimization techniques to reduce FPGA resource usage and power consumption.
+   ** Hybrid Filtering Approaches:** Combining traditional and extended Kalman filters to handle both linear and non-linear dynamics effectively.
+    **Scalable Architectures:** Designing FPGA architectures that can be easily scaled for different levels of complexity and application requirements.
+`
+* 6 **Identify Gaps** that your research will address or **a theory against** which you want to test a hypothesis.
+`
+    **Performance Benchmarks**: Lack of comprehensive performance benchmarks comparing different FPGA-based Kalman filter implementations.
+    **Application-Specific Studies**: Limited studies focusing on the specific applications of IMU sensor fusion in quadcopters and prediction in power electronics.
+    **Resource Utilization Metrics**: Need for detailed analysis on how different VHDL coding practices impact FPGA resource utilization and power consumption.
+`
+* 7 Summarise and evaluate the current knowledge in a particular field.
+   ``
+* 8 For a systematic review, the aim is to **compare**, **synthesise** and **assess** the various studies that have measured the effect of a particular idea to reveal the range and reliability of the results of those studies.
+   ``
+
+
+
+[1] B. Greetham, How to write your literature review, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
+
+
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+***
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+
+
+
+
+
 # Systematic Literature Review Plan
 
 ## Introduction
@@ -148,29 +236,4 @@ By following this plan, you can conduct a thorough and systematic literature rev
 
 
 ***
-
-
-# Literature Review Steps : 
-Based on [1], the following steps are the outline for every literature review :
-
-* 1 Formulate the RQ (research question) that you want to research.
-   ``
-* 2 Describe the context of your research (how others studies relate to each other and address issues that have a bearing on your own research project).
-   ``
-* 3 Write your critical **findings of these studies.**
-   ``
-* 4 Outline the relevant **theories**, **methodologies** and **research tools** and **instruments** that you want to use in your research.
-   ``
-* 5 Identify new solutions to previous research problems or resolve conflicts between previous studies.
-   ``
-* 6 **Identify Gaps** that your research will address or **a theory against** which you want to test a hypothesis.
-   ``
-* 7 Summarise and evaluate the current knowledge in a particular field.
-   ``
-* 8 For a systematic review, the aim is to **compare**, **synthesise** and **assess** the various studies that have measured the effect of a particular idea to reveal the range and reliability of the results of those studies.
-   ``
-
-
-
-[1] B. Greetham, How to write your literature review, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
 
