@@ -1,62 +1,74 @@
+# Literature Review Steps
 
-# Literature Review Steps : 
-Based on [1], the following steps are the outline for every literature review :
+Based on [1], the following steps outline the process for conducting a literature review:
 
-* 1 Formulate the RQ (research question) that you want to research.
-`
-- What are the advantages and disadvantages of FPGA-based implementations of Kalman filters vs software implementations ?
-- What are the trends in FPGA-based implementations of Kalman Filters in academics?
-- How can FPGA-based implementations of Kalman filters, using VHDL, improve the performance and accuracy of IMU sensor fusion for quadcopters and prediction in power electronics?
-`
-* 2 Describe the context of your research (how others studies relate to each other and address issues that have a bearing on your own research project).
-`The research on FPGA-based Kalman filters is situated at the intersection of **signal processing**, **control theory**, and **hardware design**. Previous studies have demonstrated the potential of Kalman filters in various applications (???), from aerospace to finance, due to their ability to provide optimal state estimates in noisy environments. FPGAs, known for their parallel processing capabilities and reconfigurability, present a promising platform for implementing these filters. However, existing studies often focus on either **software-based implementations** (?? How many? Why? What are they lossing?) or specific applications without thoroughly exploring the integration of Kalman filters on FPGAs for real-time, high-performance (??? how much is high performance, how much is better?) applications such as quadcopter navigation and power electronics.`
-* 3 Write your critical **findings of these studies.**
-`
-    **Performance Improvements:** FPGA-based implementations of Kalman filters can achieve significant performance improvements over software-based solutions, particularly in terms of speed and latency.
-    **Resource Utilization:** Efficient VHDL coding and FPGA resource management are crucial for optimizing the performance of Kalman filters.
-    **Application-Specific Optimizations:** Tailoring the Kalman filter design to specific applications, such as IMU sensor fusion and power electronics, can enhance accuracy and reliability.
-    **Challenges:** Common challenges include managing power consumption, handling non-linearities (addressed by Extended Kalman Filters), and ensuring scalability.
-`
-* 4 Outline the relevant **theories**, **methodologies** and **research tools** and **instruments** that you want to use in your research.
-`
-**Theories:**
+## 1. Formulate the Research Questions (RQs)
 
-    Kalman Filtering: A recursive solution to the discrete-data linear filtering problem.
-    Extended Kalman Filtering (EKF): An extension for non-linear systems.
-    Distributed Kalman Filtering (DKF): Adaptation for distributed sensor networks.
+- **RQ1:** What are the advantages and disadvantages of FPGA-based implementations of Kalman filters vs software implementations?
+- **RQ2:** What are the trends in FPGA-based implementations of Kalman Filters in academics?
+- **RQ3:** How can FPGA-based implementations of Kalman filters, using VHDL, improve the performance and accuracy of IMU sensor fusion for quadcopters and prediction in power electronics?
+- **RQ4:** What are the latest advancements in implementing Kalman filters on FPGAs?
+- **RQ5:** How do FPGA-based Kalman filters compare with software-based implementations in terms of performance, power consumption, and resource utilization?
+- **RQ6:** What are the current methodologies for IMU sensor fusion using Kalman filters in quadcopters?
+- **RQ7:** What are the challenges and solutions in predicting power electronics parameters using Kalman filters?
+- **RQ8:** What optimizations and innovations have been proposed to improve the efficiency of Kalman filters on FPGAs?
 
-**Methodologies:**
+## 2. Describe the Context of Your Research
 
-    VHDL Programming: For describing the hardware implementation of Kalman filters.
-    FPGA Design and Simulation: Using tools like GHDL for simulation and synthesis.
-    Digital Signal Processing (DSP): Techniques for handling and processing sensor data.
+The research on FPGA-based Kalman filters is situated at the intersection of **signal processing**, **control theory**, and **hardware design**. Previous studies have demonstrated the potential of Kalman filters in various applications, from aerospace to finance, due to their ability to provide optimal state estimates in noisy environments. FPGAs, known for their parallel processing capabilities and reconfigurability, present a promising platform for implementing these filters. However, existing studies often focus on either **software-based implementations** or specific applications without thoroughly exploring the integration of Kalman filters on FPGAs for real-time, high-performance applications such as quadcopter navigation and power electronics.
 
-**Research Tools:**
+### Key Points to Explore:
+- **Software-based Implementations:** How many studies focus on this? Why is this approach chosen? What are they losing by not using FPGA?
+- **High-Performance Metrics:** Define what constitutes high performance and how much better FPGA implementations are.
 
-    Bibliometrix: For bibliometric analysis of literature.
-    Atlas.ti: For qualitative data analysis.
-    FPGA Development Tools: Such as Xilinx Vivado, Altera Quartus for FPGA design and testing.
-`
-* 5 Identify new solutions to previous research problems or resolve conflicts between previous studies.
-`
-    **Optimization Techniques:** Developing new VHDL optimization techniques to reduce FPGA resource usage and power consumption.
-   ** Hybrid Filtering Approaches:** Combining traditional and extended Kalman filters to handle both linear and non-linear dynamics effectively.
-    **Scalable Architectures:** Designing FPGA architectures that can be easily scaled for different levels of complexity and application requirements.
-`
-* 6 **Identify Gaps** that your research will address or **a theory against** which you want to test a hypothesis.
-`
-    **Performance Benchmarks**: Lack of comprehensive performance benchmarks comparing different FPGA-based Kalman filter implementations.
-    **Application-Specific Studies**: Limited studies focusing on the specific applications of IMU sensor fusion in quadcopters and prediction in power electronics.
-    **Resource Utilization Metrics**: Need for detailed analysis on how different VHDL coding practices impact FPGA resource utilization and power consumption.
-`
-* 7 Summarise and evaluate the current knowledge in a particular field.
-   ``
-* 8 For a systematic review, the aim is to **compare**, **synthesise** and **assess** the various studies that have measured the effect of a particular idea to reveal the range and reliability of the results of those studies.
-   ``
+## 3. Critical Findings of These Studies
 
+- **Performance Improvements:** FPGA-based implementations of Kalman filters can achieve significant performance improvements over software-based solutions, particularly in terms of speed and latency.
+- **Resource Utilization:** Efficient VHDL coding and FPGA resource management are crucial for optimizing the performance of Kalman filters.
+- **Application-Specific Optimizations:** Tailoring the Kalman filter design to specific applications, such as IMU sensor fusion and power electronics, can enhance accuracy and reliability.
+- **Challenges:** Common challenges include managing power consumption, handling non-linearities (addressed by Extended Kalman Filters), and ensuring scalability.
 
+## 4. Relevant Theories, Methodologies, and Research Tools
 
-[1] B. Greetham, How to write your literature review, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
+### Theories:
+- **Kalman Filtering:** A recursive solution to the discrete-data linear filtering problem.
+- **Extended Kalman Filtering (EKF):** An extension for non-linear systems.
+- **Distributed Kalman Filtering (DKF):** Adaptation for distributed sensor networks.
+
+### Methodologies:
+- **VHDL Programming:** For describing the hardware implementation of Kalman filters.
+- **FPGA Design and Simulation:** Using tools like GHDL for simulation and synthesis.
+- **Digital Signal Processing (DSP):** Techniques for handling and processing sensor data.
+
+### Research Tools:
+- **Bibliometrix:** For bibliometric analysis of literature.
+- **Atlas.ti:** For qualitative data analysis.
+- **FPGA Development Tools:** Such as Xilinx Vivado and Altera Quartus for FPGA design and testing.
+
+## 5. New Solutions to Previous Research Problems
+
+- **Optimization Techniques:** Developing new VHDL optimization techniques to reduce FPGA resource usage and power consumption.
+- **Hybrid Filtering Approaches:** Combining traditional and extended Kalman filters to handle both linear and non-linear dynamics effectively.
+- **Scalable Architectures:** Designing FPGA architectures that can be easily scaled for different levels of complexity and application requirements.
+
+## 6. Identify Gaps That Your Research Will Address
+
+- **Performance Benchmarks:** Lack of comprehensive performance benchmarks comparing different FPGA-based Kalman filter implementations.
+- **Application-Specific Studies:** Limited studies focusing on the specific applications of IMU sensor fusion in quadcopters and prediction in power electronics.
+- **Resource Utilization Metrics:** Need for detailed analysis on how different VHDL coding practices impact FPGA resource utilization and power consumption.
+
+## 7. Summarize and Evaluate the Current Knowledge
+
+The current body of knowledge highlights the effectiveness of Kalman filters in various domains, particularly when implemented on FPGAs for real-time applications. However, there is a significant scope for research in optimizing these implementations for specific high-performance applications such as drone navigation and power grid management. The use of advanced FPGA features and optimization techniques remains underexplored, presenting an opportunity for significant contributions to the field.
+
+## 8. Systematic Review Aim
+
+The aim of the systematic review is to compare, synthesize, and assess various studies on FPGA-based Kalman filters to determine their effectiveness in improving performance and accuracy in IMU sensor fusion and power electronics prediction. This review will help reveal the range and reliability of results, identify best practices, and provide a foundation for future research in this area.
+
+## References
+
+[1] B. Greetham, *How to write your literature review*, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
+
 
 
 
