@@ -1,1 +1,1 @@
-![FPGA Kalman Filter](https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/footer.png)
+<img src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/footer.png" alt="FPGA Kalman Filter" width="100%">
