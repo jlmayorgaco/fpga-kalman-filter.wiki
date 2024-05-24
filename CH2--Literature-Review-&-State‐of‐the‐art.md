@@ -138,3 +138,39 @@ Structure the systematic literature review report as follows:
 6. **Synthesis and Report Writing:** Compile the report, ensuring proper citation and referencing.
 
 By following this plan, you can conduct a thorough and systematic literature review that provides valuable insights into the implementation of Kalman filters on FPGA platforms for IMU sensor fusion and power electronics prediction.
+
+
+
+***
+
+<br>
+<br>
+
+
+***
+
+
+# Literature Review Steps : 
+Based on [1], the following steps are the outline for every literature review :
+
+* 1 Formulate the RQ (research question) that you want to research.
+   ``
+* 2 Describe the context of your research (how others studies relate to each other and address issues that have a bearing on your own research project).
+   ``
+* 3 Write your critical **findings of these studies.**
+   ``
+* 4 Outline the relevant **theories**, **methodologies** and **research tools** and **instruments** that you want to use in your research.
+   ``
+* 5 Identify new solutions to previous research problems or resolve conflicts between previous studies.
+   ``
+* 6 **Identify Gaps** that your research will address or **a theory against** which you want to test a hypothesis.
+   ``
+* 7 Summarise and evaluate the current knowledge in a particular field.
+   ``
+* 8 For a systematic review, the aim is to **compare**, **synthesise** and **assess** the various studies that have measured the effect of a particular idea to reveal the range and reliability of the results of those studies.
+   ``
+
+
+
+[1] B. Greetham, How to write your literature review, 1st ed. in Macmillan study skills. London: Macmillan International Higher Education, 2021.
+
