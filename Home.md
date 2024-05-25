@@ -26,6 +26,14 @@
           <img width="200px"  src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__circuits.svg?raw=true"/>
         </a>
       </td>
+ <td>
+        <div class="markdown-heading">
+          <h2 class="heading-element">Math & Theory</h2>
+        </div>
+        <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH3--Theory-&-Mathematical-Background" >
+          <img width="200px"  src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__math.png?raw=true"/>
+        </a>
+      </td>
     </tr>
   </tbody>
 </table>
