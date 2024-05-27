@@ -6,12 +6,13 @@
    <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__state-of-the-art.png">
 </a>
 
-<a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH4--Circuits-&-Schematics">
-   <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__circuits.png">
-</a>
 
 <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH3--Theory-&-Mathematical-Background">
    <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__math.png">
+</a>
+
+<a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH4--Circuits-&-Schematics">
+   <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__circuits.png">
 </a>
 
 <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH5--Guides-&-Tutorials">
