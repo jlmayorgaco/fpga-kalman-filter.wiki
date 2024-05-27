@@ -17,3 +17,8 @@
 <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH5--Guides-&-Tutorials">
    <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__tutorial.png">
 </a>
+
+<a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH6---Papers,-Conferences-&-Reports">
+   <img width="100%" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_menu__papers.png">
+</a>
+
