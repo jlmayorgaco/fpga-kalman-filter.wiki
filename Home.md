@@ -63,5 +63,35 @@
         </a>
       </td>
     </tr>
+    <tr>
+      <td>
+        <div class="markdown-heading">
+          <h2 class="heading-element">Guides & Tutorials</h2>
+        </div>
+        <a
+          href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH5--Guides-&-Tutorials"
+        >
+          <img
+            width="200px"
+            src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__project.png?raw=true"
+          />
+        </a>
+      </td>
+ <td>
+        <div class="markdown-heading">
+          <h2 class="heading-element">Papers & Research</h2>
+        </div>
+        <a
+          href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH6---Papers,-Conferences-&-Reports"
+        >
+          <img
+            width="200px"
+            src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__papers.png?raw=true"
+          />
+        </a>
+      </td>
+ <td>    </td>
+ <td>    </td>
+    </tr>
   </tbody>
 </table>
