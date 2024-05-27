@@ -1,4 +1,6 @@
 # Project Uniandes FPGA Kalman Filter 2024
+# Project Uniandes FPGA Kalman Filter 2024 # Project Uniandes FPGA Kalman Filter
+2024
 <table role="table">
   <thead>
     <tr>
@@ -36,19 +38,7 @@
           />
         </a>
       </td>
-      <td>
-        <div class="markdown-heading">
-          <h2 class="heading-element">Circuits</h2>
-        </div>
-        <a
-          href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH4--Circuits-&-Schematics"
-        >
-          <img
-            width="200px"
-            src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__circuits.svg?raw=true"
-          />
-        </a>
-      </td>
+
       <td>
         <div class="markdown-heading">
           <h2 class="heading-element">Math & Theory</h2>
@@ -59,6 +49,20 @@
           <img
             width="200px"
             src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__math.png?raw=true"
+          />
+        </a>
+      </td>
+
+      <td>
+        <div class="markdown-heading">
+          <h2 class="heading-element">Circuits</h2>
+        </div>
+        <a
+          href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH4--Circuits-&-Schematics"
+        >
+          <img
+            width="200px"
+            src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__circuits.svg?raw=true"
           />
         </a>
       </td>
@@ -77,7 +81,7 @@
           />
         </a>
       </td>
- <td>
+      <td>
         <div class="markdown-heading">
           <h2 class="heading-element">Papers & Research</h2>
         </div>
@@ -90,8 +94,8 @@
           />
         </a>
       </td>
- <td>    </td>
- <td>    </td>
+      <td></td>
+      <td></td>
     </tr>
   </tbody>
 </table>
