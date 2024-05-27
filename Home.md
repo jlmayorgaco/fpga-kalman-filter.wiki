@@ -10,6 +10,14 @@
   </thead>
   <tbody>
     <tr>
+<td>
+        <div class="markdown-heading">
+          <h2 class="heading-element">Project Planning</h2>
+        </div>
+        <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH1--Overview-&-Planning" >
+          <img width="200px"  src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__project.png?raw=true"/>
+        </a>
+      </td>
       <td>
         <div class="markdown-heading">
           <h2 class="heading-element">Lit. Review</h2>
@@ -34,6 +42,7 @@
           <img width="200px"  src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__math.png?raw=true"/>
         </a>
       </td>
+
     </tr>
   </tbody>
 </table>
