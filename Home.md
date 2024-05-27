@@ -40,7 +40,7 @@
       <td>
         <h2>Guides & Tutorials</h2>
         <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH5--Guides-&-Tutorials">
-          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__project.png?raw=true" />
+          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__tutorials.png?raw=true" />
         </a>
       </td>
       <td>
