@@ -50,57 +50,57 @@ In the realm of power systems, various methods are employed for frequency estima
 
 **Least Squares Estimation**:
 
-- Method: Least squares estimation fits a sinusoidal model to the observed signal to estimate its frequency.
-- Advantages: It can handle noisy data well and provides good accuracy under certain conditions.
-- Limitations: Requires a sufficient number of samples for accurate estimation, and its performance can degrade in the presence of significant noise or harmonics.
+- **Method**: Least squares estimation fits a sinusoidal model to the observed signal to estimate its frequency.
+- **Advantages**: It can handle noisy data well and provides good accuracy under certain conditions.
+- **Limitations**: Requires a sufficient number of samples for accurate estimation, and its performance can degrade in the presence of significant noise or harmonics.
 
 **Wavelet Transform**:
 
-- Method: Wavelet transform analyzes signals in both time and frequency domains simultaneously, allowing for localization of frequency components.
-- Advantages: It offers good time-frequency resolution and is suitable for detecting transient events.
-- Limitations: Computational complexity can be high, and selection of appropriate wavelets and scales can affect accuracy.
+- **Method**: Wavelet transform analyzes signals in both time and frequency domains simultaneously, allowing for localization of frequency components.
+- **Advantages**: It offers good time-frequency resolution and is suitable for detecting transient events.
+- **Limitations**: Computational complexity can be high, and selection of appropriate wavelets and scales can affect accuracy.
 
 **Hilbert Transform**:
 
-- Method: The Hilbert transform is used to compute the analytic signal from which instantaneous frequency can be derived.
-- Advantages: It provides instantaneous frequency estimation and is effective for non-stationary signals.
-- Limitations: Sensitivity to noise and signal discontinuities can affect accuracy.
+- **Method**: The Hilbert transform is used to compute the analytic signal from which instantaneous frequency can be derived.
+- **Advantages**: It provides instantaneous frequency estimation and is effective for non-stationary signals.
+- **Limitations**: Sensitivity to noise and signal discontinuities can affect accuracy.
 
 **Maximum Likelihood Estimation**:
 
-- Method: Maximum likelihood estimation (MLE) finds the parameter values that maximize the likelihood function of observed data, assuming a statistical model.
-- Advantages: It provides statistically efficient estimates and can handle different noise models.
-- Limitations: Computational complexity increases with the number of parameters, and it may require assumptions about noise distribution.
+- **Method**: Maximum likelihood estimation (MLE) finds the parameter values that maximize the likelihood function of observed data, assuming a statistical model.
+- **Advantages**: It provides statistically efficient estimates and can handle different noise models.
+- **Limitations**: Computational complexity increases with the number of parameters, and it may require assumptions about noise distribution.
 
 **Cepstrum Analysis**:
 
-- Method: Cepstrum analysis converts the frequency domain into the quefrency domain, where pitch periods can be identified as peaks in the cepstrum.
-- Advantages: It is effective for detecting periodic components and can handle harmonic distortions.
-- Limitations: Sensitivity to noise and the need for careful parameter tuning can impact accuracy.
+- **Method**: Cepstrum analysis converts the frequency domain into the quefrency domain, where pitch periods can be identified as peaks in the cepstrum.
+- **Advantages**: It is effective for detecting periodic components and can handle harmonic distortions.
+- **Limitations**: Sensitivity to noise and the need for careful parameter tuning can impact accuracy.
 
 **Zero-Crossing Detection**:
 
-- Method: Identifies points where the AC waveform crosses zero voltage.
-- Advantages: Straightforward and quick to implement.
-- Limitations: Suffers from accuracy issues, especially in noisy environments where small fluctuations can lead to errors in frequency estimation.
+- **Method**: Identifies points where the AC waveform crosses zero voltage.
+- **Advantages**: Straightforward and quick to implement.
+- **Limitations**: Suffers from accuracy issues, especially in noisy environments where small fluctuations can lead to errors in frequency estimation.
 
 **Fast Fourier Transform (FFT)**:
 
-- Method: Converts the time-domain signal into the frequency domain.
-- Advantages: Provides accurate frequency information across a wide range of frequencies.
-- Limitations: Computationally intensive, which may not be suitable for real-time applications without optimized hardware or algorithms. Processing time increases with signal length and resolution.
+- **Method**: Converts the time-domain signal into the frequency domain.
+- **Advantages**: Provides accurate frequency information across a wide range of frequencies.
+- **Limitations**: Computationally intensive, which may not be suitable for real-time applications without optimized hardware or algorithms. Processing time increases with signal length and resolution.
 
 **Phase-Locked Loop (PLL)**:
 
-- Method: Tracks the phase and frequency of the input signal using a feedback mechanism.
-- Advantages: Widely used and robust against noise, making it suitable for steady-state frequency tracking.
-- Limitations: Can exhibit slower response times to rapid frequency changes or transient conditions. Tuning PLL parameters for optimal performance can be complex.
+- **Method**: Tracks the phase and frequency of the input signal using a feedback mechanism.
+- **Advantages**: Widely used and robust against noise, making it suitable for steady-state frequency tracking.
+- **Limitations**: Can exhibit slower response times to rapid frequency changes or transient conditions. Tuning PLL parameters for optimal performance can be complex.
 
 **Kalman Filter**:
 
-- Method: A recursive algorithm that estimates the state of a system based on noisy measurements.
-- Advantages: Provides real-time updates, handles uncertainties in measurements, and offers predictive capabilities.
-- Limitations: Requires accurate modeling of system dynamics and noise characteristics. Initialization and tuning of covariance matrices can affect performance.
+- **Method**: A recursive algorithm that estimates the state of a system based on noisy measurements.
+- **Advantages**: Provides real-time updates, handles uncertainties in measurements, and offers predictive capabilities.
+- **Limitations**: Requires accurate modeling of system dynamics and noise characteristics. Initialization and tuning of covariance matrices can affect performance.
 
 
 
