@@ -40,11 +40,8 @@ To address frequency stability issues in microgrids and distributed generation:
 Accurately estimating the frequency of an alternating current (AC) signal in a microgrid is pivotal for several operational aspects:
 
 - **Stability Control:** Ensuring stable operation by balancing supply and demand in real-time.
-
 - **Synchronization**: Coordinating with the main grid or other microgrids during grid-connected modes.
-
 - **Protection**: Triggering protective measures in response to frequency deviations that could indicate potential grid instability.
-
 - **Load Shedding**: Implementing controlled load shedding to prevent cascading failures and blackouts.
 
 ## Alternatives for Frequency Estimation
