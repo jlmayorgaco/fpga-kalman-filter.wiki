@@ -4,6 +4,12 @@
 
 Microgrids play a crucial role in modern power distribution by offering localized, resilient power solutions that can disconnect from the main grid during disturbances. Effective frequency estimation within microgrids is essential for maintaining stability, optimizing power distribution, and safeguarding against potential disruptions. The frequency of the electrical grid serves as a vital indicator of its operational health, influencing decisions related to power generation, consumption, and grid synchronization.
 
+Frequency estimation in electrical systems is crucial for maintaining stability and efficiency in power grids, including microgrids and distributed generation setups. The primary challenge lies in accurately determining the frequency of alternating current (AC) signals amidst varying conditions such as load changes, grid disturbances, and noise. This estimation is vital for synchronizing power generation and consumption, triggering protective measures during abnormalities, and ensuring grid reliability.
+
+Various methods are employed for frequency estimation, ranging from simple zero-crossing detection to complex algorithms like Kalman filters and FFT. Each method balances speed, accuracy, and computational efficiency differently, catering to specific application needs. Researchers and engineers continually refine these methods to improve accuracy and adaptability to evolving grid environments.
+
+Applications span from traditional power grids to emerging microgrids and renewable energy systems where frequency stability directly impacts operational efficiency and reliability. Despite advancements, challenges such as noise interference, computational overhead, and real-time processing constraints remain areas of active research and development.
+
 
 ## Why Is Important to Research This? 
 
