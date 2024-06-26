@@ -1,6 +1,9 @@
 # Frequency Estimation in Microgrids: Advanced Techniques and Implementations
 
+##  What is the problem ?
+
 Microgrids play a crucial role in modern power distribution by offering localized, resilient power solutions that can disconnect from the main grid during disturbances. Effective frequency estimation within microgrids is essential for maintaining stability, optimizing power distribution, and safeguarding against potential disruptions. The frequency of the electrical grid serves as a vital indicator of its operational health, influencing decisions related to power generation, consumption, and grid synchronization.
+
 
 ## Why Is Important to Research This? 
 
