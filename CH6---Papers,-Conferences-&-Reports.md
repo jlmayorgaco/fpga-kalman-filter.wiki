@@ -63,11 +63,13 @@ Accurately estimating the frequency of an alternating current (AC) signal in a m
 - **Zero-Crossing Detection:** Identifies zero crossings of the AC waveform using basic circuitry.
 - **Frequency Counting:** Uses frequency counters and basic signal processing to estimate frequency.
 
+**Measurement Technologies:** Analog voltmeters, oscilloscopes, and frequency counters.
+
+An example of how does this work, a register will count how many times the signal cross zero and then count the frequency. This simple algorithm works but needs a window large enough to capture the steady state of the signal and thus recognize the small disturbances. This methods has one important issue, this needs a prolonged time of steady signal frequency at least 10 seconds  (for signals around 50hz used for power systems)
 
 ![Zero Cross Counting](https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/graph/Wiki_Estimators_ZeroCross_P2.png)
 ![MSE Error Zero Cross Counting](https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/graph/Wiki_Estimators_ZeroCross_P3.png)
 
-**Measurement Technologies:** Analog voltmeters, oscilloscopes, and frequency counters.
 
 ### Phase-Locked Loop (PLL) Era (1970s - Present):
 
