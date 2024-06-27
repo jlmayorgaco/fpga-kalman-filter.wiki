@@ -58,49 +58,53 @@ Accurately estimating the frequency of an alternating current (AC) signal in a m
 
 # Evolution of Frequency Estimation Techniques: A Chronological Overview
 
-## Early Methods (Pre-1970s):
+### Early Methods (Pre-1970s):
 
 - **Zero-Crossing Detection:** Identifies zero crossings of the AC waveform using basic circuitry.
 - **Frequency Counting:** Uses frequency counters and basic signal processing to estimate frequency.
 
+
+![Zero Cross Counting](https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/graph/Wiki_Estimators_ZeroCross_P2.png)
+![MSE Error Zero Cross Counting](https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/graph/Wiki_Estimators_ZeroCross_P3.png)
+
 **Measurement Technologies:** Analog voltmeters, oscilloscopes, and frequency counters.
 
-## Phase-Locked Loop (PLL) Era (1970s - Present):
+### Phase-Locked Loop (PLL) Era (1970s - Present):
 
 - **Analog PLL:** Analog circuits used to track phase and frequency.
 - **Digital PLL:** Introduction of digital implementations for improved accuracy and flexibility.
 
 **Measurement Technologies:** Digital frequency counters, phase detectors, and analog-to-digital converters (ADCs).
 
-## Digital Signal Processing (DSP) Advances (1980s - Present):
+### Digital Signal Processing (DSP) Advances (1980s - Present):
 
 - **Fast Fourier Transform (FFT):** Transforms time-domain signals into frequency-domain signals for accurate frequency estimation.
 - **Wavelet Transform:** Provides localized frequency analysis.
 
 **Measurement Technologies:** Digital oscilloscopes, spectrum analyzers, and DSP boards.
 
-## Kalman Filter and Adaptive Algorithms (1980s - Present):
+### Kalman Filter and Adaptive Algorithms (1980s - Present):
 
 - **Kalman Filter:** Recursive algorithm integrating predictions with measurements for real-time frequency estimation, adaptable to noise and system dynamics.
 - **Adaptive Filters:** Techniques evolving to handle non-stationary signals and improve accuracy.
 
 **Measurement Technologies:** Sensors such as voltage and current transformers, synchrophasors, and PMUs (Phasor Measurement Units).
 
-## Machine Learning and AI (2000s - Present):
+### Machine Learning and AI (2000s - Present):
 
 - **Neural Networks:** Application of neural networks for non-linear frequency estimation.
 - **Deep Learning:** Utilization of deep learning models for complex frequency estimation tasks.
 
 **Measurement Technologies:** Smart meters, distributed sensor networks, and IoT devices for real-time data collection.
 
-## Integration with Smart Grids and IoT (2010s - Present):
+### Integration with Smart Grids and IoT (2010s - Present):
 
 - **Distributed Estimation:** Methods for decentralized frequency estimation in smart grid networks.
 - **IoT Integration:** Incorporation of IoT devices and communication protocols (e.g., MQTT, CoAP) for real-time data transmission and analysis.
 
 **Measurement Technologies:** Smart grid sensors, IoT-enabled devices, and cloud-based data analytics platforms.
 
-## Current Trends (2020s - Present):
+### Current Trends (2020s - Present):
 
 - **Hybrid Approaches:** Combining traditional methods with machine learning for enhanced accuracy and robustness.
 - **Edge Computing:** Utilization of edge devices for real-time processing and decision-making.
