@@ -1,4 +1,10 @@
 # Literature Review Results
+
+## SCOPUS - 2023 Power Systems Frequency Estimator
+![publication_trend](https://github.com/jlmayorgaco/fpga-kalman-filter/assets/167396627/3b929674-58f6-40d9-a238-daba5e721c84)
+
+
+
 ## SCOPUS 2013 - 2023 Power Systems Frequency Kalman
 
 ![Screenshot 2024-07-05 at 10 15 21 AM](https://github.com/jlmayorgaco/fpga-kalman-filter/assets/167396627/1ce541d5-0c4f-4639-bd5d-70fe6b1b4857)
