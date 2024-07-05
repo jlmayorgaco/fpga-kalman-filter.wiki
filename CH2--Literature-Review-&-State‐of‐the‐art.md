@@ -1,3 +1,19 @@
+# Literature Review Results
+## SCOPUS 2013 - 2023 Power Systems Frequency Kalman
+
+![Screenshot 2024-07-05 at 10 15 21 AM](https://github.com/jlmayorgaco/fpga-kalman-filter/assets/167396627/1ce541d5-0c4f-4639-bd5d-70fe6b1b4857)
+
+* The average document age of 5.37 years suggests that the field is relatively young but maturing. An average of 12.74 citations per document indicates a moderate level of impact and recognition within the academic community.
+
+* The high number of Keywords Plus ( Keywords Plus (ID): 5064, Author's Keywords (DE): 2035) and Author's Keywords indicates a wide variety of research topics and themes within the field. This diversity suggests that the field is multidisciplinary and covers numerous subtopics.
+
+* With only 14 authors of single-authored documents, it is evident that collaboration is common in this research area. The majority of the research is conducted by teams rather than individual authors ( Grouped in 5 major clusters)
+
+* An average of 3.56 co-authors per document highlights a collaborative research environment. The international co-authorship rate of 21.86% shows significant global collaboration, indicating that the research area is internationally recognized and researchers frequently work across borders.
+
+* The majority of the documents are journal articles (360) and conference papers (281), which is typical for many scientific fields. The presence of 51 review papers suggests that there are substantial efforts to synthesize and summarize existing research, which is crucial for guiding future studies. (around 12%)
+
+
 # Literature Review Steps
 
 Based on [1], the following steps outline the process for conducting a literature review:
