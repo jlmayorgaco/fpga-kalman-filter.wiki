@@ -11,13 +11,13 @@
       <td>
         <h2>Lit. Review Planning & Notes</h2>
         <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH2.1-Literature-Review-Planning-and-Notes">
-          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__planning.png?raw=true" />
+          <img width="400px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__planning.png?raw=true" />
         </a>
       </td>
       <td>
         <h2>Lit. Review Writing & Results</h2>
         <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH2.2-Literature-Review-Results">
-          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__write_and_results.png?raw=true" />
+          <img width="400px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__write_and_results.png?raw=true" />
         </a>
       </td>
     </tr>
