@@ -1,4 +1,31 @@
-# Literature Review Results
+# Literature Review 
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <h2>Lit. Review Planning & Notes</h2>
+        <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH2.1-Literature-Review-Planning-and-Notes">
+          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__planning.png?raw=true" />
+        </a>
+      </td>
+      <td>
+        <h2>Lit. Review Writing & Results</h2>
+        <a href="https://github.com/jlmayorgaco/fpga-kalman-filter/wiki/CH2.2-Literature-Review-Results">
+          <img width="200px" src="https://github.com/jlmayorgaco/fpga-kalman-filter/blob/main/images/wiki/wiki_button__ch2_lit_review__write_and_results.png?raw=true" />
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## SCOPUS - 2023 Power Systems Frequency Estimator
 ![publication_trend](https://github.com/jlmayorgaco/fpga-kalman-filter/assets/167396627/3b929674-58f6-40d9-a238-daba5e721c84)
